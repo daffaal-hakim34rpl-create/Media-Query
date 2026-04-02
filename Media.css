@@ -1,0 +1,45 @@
+@media screen and 
+(min-width: 480px){
+    body {
+        font-family: Arial, Helvetica, sans-serif;
+        background-color: rgb(211, 211, 246);
+        font-size: small;
+    };
+    h1 {
+        color: #333;
+    }
+    p {
+        color: #666;
+    }
+}
+
+@media screen and 
+(min-width: 768px){
+    body {
+        font-family: 'Times New Roman', Times, serif;
+        background-color: rgb(198, 251, 198);
+        font-size: medium;
+    };
+    h1 {
+        color: #222;
+    }
+    p {
+        color: #555;
+    }
+}
+
+
+@media screen and 
+(min-width: 1200px){
+    body {
+        font-family:'Courier New', Courier, monospace
+        background-color: rgb(255, 187, 187);
+        font-size: large;
+    };
+    h1 {
+        color: #111;
+    }
+    p {
+        color: #444;
+    }
+}
